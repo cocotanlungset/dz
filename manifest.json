@@ -1,11 +1,12 @@
 {
-  "seq": 1,
-  "version": "0.0.0",
+  "seq": 2,
+  "version": "1.20.62",
   "maintenance": false,
   "maintenance_message": "",
   "update_enabled": false,
   "delete_patch": false,
-  "min_launcher_version": "1.0.0",
+  "min_launcher_version": "1.0.3",
+  "game_args": "/t3enter 19007B217E273225326412261D401E161D0A513A171C531304 IN",
   "files": [],
   "delete": []
 }
