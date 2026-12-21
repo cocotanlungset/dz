@@ -1,6 +1,6 @@
 {
-  "seq": 8,
-  "version": "1.20.82",
+  "seq": 9,
+  "version": "1.20.83",
   "maintenance": false,
   "maintenance_message": "",
   "update_enabled": true,
@@ -11,8 +11,8 @@
     {
       "path": "patch_core.dll",
       "url": "https://raw.githubusercontent.com/cocotanlungset/dz/main/patch_core.dll",
-      "size": 2187776,
-      "sha256": "af4e65514ff2c505c8bda967d0c887a77740cc3549168bf89900ed753630db36",
+      "size": 2187264,
+      "sha256": "77aceda3f639bc091a1424afe8bc1fcf9feb0e6deab2f6dcb6c976df696e21ad",
       "self": false
     }
   ],
