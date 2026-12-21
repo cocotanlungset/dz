@@ -1,18 +1,18 @@
 {
-  "seq": 5,
-  "version": "1.20.62",
+  "seq": 6,
+  "version": "1.20.80",
   "maintenance": false,
   "maintenance_message": "",
   "update_enabled": true,
   "delete_patch": false,
-  "min_launcher_version": "1.2.3",
+  "min_launcher_version": "1.3.0",
   "game_args": "/t3enter 19007B217E273225326412261D401E161D0A513A171C531304 IN",
   "files": [
     {
       "path": "patch_core.dll",
       "url": "https://raw.githubusercontent.com/cocotanlungset/dz/main/patch_core.dll",
-      "size": 2163200,
-      "sha256": "78349c502a385b172a4ffd0c8653ada8175807f529ffcd34fe7ea85b387f09f4",
+      "size": 2187264,
+      "sha256": "42cb078f8858d539af653d84c77b156c800f5fea88babd81f9a19162e9938f61",
       "self": false
     }
   ],
