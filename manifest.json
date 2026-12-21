@@ -1,0 +1,11 @@
+{
+  "seq": 1,
+  "version": "0.0.0",
+  "maintenance": false,
+  "maintenance_message": "",
+  "update_enabled": false,
+  "delete_patch": false,
+  "min_launcher_version": "1.0.0",
+  "files": [],
+  "delete": []
+}
