@@ -1,7 +1,7 @@
 {
   "changelog": [
-    "Camera save / load (.dcam)",
-    "Cleaner dxconfig for players",
-    "Launcher closes after start"
+    "Free Camera add save / load (.dcam)",
+    "Add High FPS",
+    "Fixes mini bugs"
   ]
 }
