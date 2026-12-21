@@ -1,0 +1,7 @@
+{
+  "changelog": [
+    "Camera save / load (.dcam)",
+    "Cleaner dxconfig for players",
+    "Launcher closes after start"
+  ]
+}
